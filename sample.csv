@@ -1,0 +1,9 @@
+title,author,isbn,publication_year
+First ISBN Book,Author Five,1234567890,1999
+Second ISBN Book,Author Five,1234567890123,1999
+Invalid ISBN Book,Author Five,123456785554545454,1999
+Invalid ISBN Book,Author Five,12345678,1999
+Third ISBN Book,Author Five,1234567891,1999
+Duplicate ISBN Book,Author Five,1234567890123,1999
+Invalid ISBN Book,Author Five,12345678,1999
+Invalid ISBN Book,Author Five,bye,1999
